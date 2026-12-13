@@ -1,0 +1,11 @@
+C:\Users\hp\Documents\ch5ex1\CH5ex1\CH5ex1\bin\Debug\CH5ex1.exe.config
+C:\Users\hp\Documents\ch5ex1\CH5ex1\CH5ex1\bin\Debug\CH5ex1.exe
+C:\Users\hp\Documents\ch5ex1\CH5ex1\CH5ex1\bin\Debug\CH5ex1.pdb
+C:\Users\hp\Documents\ch5ex1\CH5ex1\CH5ex1\obj\Debug\CH5ex1.csproj.AssemblyReference.cache
+C:\Users\hp\Documents\ch5ex1\CH5ex1\CH5ex1\obj\Debug\CH5ex1.Form1.resources
+C:\Users\hp\Documents\ch5ex1\CH5ex1\CH5ex1\obj\Debug\CH5ex1.Properties.Resources.resources
+C:\Users\hp\Documents\ch5ex1\CH5ex1\CH5ex1\obj\Debug\CH5ex1.csproj.GenerateResource.cache
+C:\Users\hp\Documents\ch5ex1\CH5ex1\CH5ex1\obj\Debug\CH5ex1.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\ch5ex1\CH5ex1\CH5ex1\obj\Debug\CH5ex1.exe
+C:\Users\hp\Documents\ch5ex1\CH5ex1\CH5ex1\obj\Debug\CH5ex1.pdb
+C:\Users\hp\Documents\ch5ex1\CH5ex1\CH5ex1\obj\Debug\CH5ex1.exe.config

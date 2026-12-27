@@ -1,0 +1,11 @@
+C:\Users\hp\Documents\assment account banks system\assment account banks system\assment account banks system\bin\Debug\assment account banks system.exe.config
+C:\Users\hp\Documents\assment account banks system\assment account banks system\assment account banks system\bin\Debug\assment account banks system.exe
+C:\Users\hp\Documents\assment account banks system\assment account banks system\assment account banks system\bin\Debug\assment account banks system.pdb
+C:\Users\hp\Documents\assment account banks system\assment account banks system\assment account banks system\obj\Debug\assment account banks system.csproj.AssemblyReference.cache
+C:\Users\hp\Documents\assment account banks system\assment account banks system\assment account banks system\obj\Debug\assment_account_banks_system.Form1.resources
+C:\Users\hp\Documents\assment account banks system\assment account banks system\assment account banks system\obj\Debug\assment_account_banks_system.Properties.Resources.resources
+C:\Users\hp\Documents\assment account banks system\assment account banks system\assment account banks system\obj\Debug\assment account banks system.csproj.GenerateResource.cache
+C:\Users\hp\Documents\assment account banks system\assment account banks system\assment account banks system\obj\Debug\assment account banks system.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\assment account banks system\assment account banks system\assment account banks system\obj\Debug\assment account banks system.exe
+C:\Users\hp\Documents\assment account banks system\assment account banks system\assment account banks system\obj\Debug\assment account banks system.pdb
+C:\Users\hp\Documents\assment account banks system\assment account banks system\assment account banks system\obj\Debug\assment account banks system.exe.config

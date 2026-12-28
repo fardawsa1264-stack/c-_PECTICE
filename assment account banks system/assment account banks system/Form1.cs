@@ -105,13 +105,14 @@ namespace assment_account_banks_system
                 con.Close();
             }
         }
+        
+        
 
         private void bupdate_Click(object sender, EventArgs e)
         {
             try
             {
                 con.Open();
-
                 string query = "UPDATE Accountss SET FullName=@FullName, Deposit=@Deposit WHERE AccountID=@Id";
                 SqlCommand cmd = new SqlCommand(query, con);
 
